@@ -1,10 +1,15 @@
-# GitSnail Homebrew tap
+# Homebrew tap
 
 ```sh
 brew tap burakturkis/tap
 brew trust burakturkis/tap
-brew install --cask gitsnail
 ```
 
-Homebrew asks you to trust third-party taps once (`brew trust`). GitSnail updates itself after
-installing; `brew upgrade --cask gitsnail` works too. More at https://gitsnail.com.
+Homebrew asks you to trust third-party taps once (`brew trust`).
+
+| App | Install | More |
+| --- | --- | --- |
+| GitSnail | `brew install --cask gitsnail` | https://gitsnail.com |
+| CrispyShot | `brew install --cask crispyshot` | https://crispyshot.neisterse.com |
+
+Both apps update themselves after installing; `brew upgrade --cask <name>` works too.
