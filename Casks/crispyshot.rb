@@ -1,6 +1,6 @@
 cask "crispyshot" do
-  version "1.3.3"
-  sha256 "08309a3bd64cccbba3e022e9611cb069dfab32f72a75fa53da80d69ff0f8b697"
+  version "1.3.4"
+  sha256 "6bb1fe0fbcc5059d0cd05ee8b9533ecfb76e1a4a6cf340f89a26f7ac47617eec"
 
   url "https://cdn.neisterse.com/crispyshot/releases/#{version}/CrispyShot_#{version}.dmg"
   name "CrispyShot"
