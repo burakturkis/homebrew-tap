@@ -11,5 +11,6 @@ Homebrew asks you to trust third-party taps once (`brew trust`).
 | --- | --- | --- |
 | GitSnail | `brew install --cask gitsnail` | https://gitsnail.com |
 | CrispyShot | `brew install --cask crispyshot` | https://crispyshot.neisterse.com |
+| Droidock | `brew install --cask droidock` | https://droidock.neisterse.com |
 
-Both apps update themselves after installing; `brew upgrade --cask <name>` works too.
+All apps update themselves after installing; `brew upgrade --cask <name>` works too.
