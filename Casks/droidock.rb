@@ -1,6 +1,6 @@
 cask "droidock" do
-  version "0.1.60"
-  sha256 "d51ad4eb1b1ac53e05fc50c656945e7cb0e146c62fc472c3d0f140565a7a861d"
+  version "0.1.61"
+  sha256 "b50720fcb6a6c8b497be85810b2e04fe9e5109b103bd29dd674f14f3537be534"
 
   url "https://cdn.neisterse.com/droidock/releases/#{version}/Droidock_#{version}_aarch64.dmg"
   name "Droidock"
