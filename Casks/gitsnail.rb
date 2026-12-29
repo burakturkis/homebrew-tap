@@ -1,9 +1,9 @@
 cask "gitsnail" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.3"
-  sha256 arm:   "ef02b133bbbe72215ba06b35cdd30f3b187ffe716b9ebdf64b17f44d23b10156",
-         intel: "e22121a8f4245f666eb2ab7776c87c5fb6d393726d30b5d68691d057ea3ebecb"
+  version "0.4.4"
+  sha256 arm:   "5ad5e94499132b67be036043c672baa3946b6073bfcf85ad5956fa6001633099",
+         intel: "f1576f1d1e14e607178f1de61b00aa61e3ab818add1d8e61de991efb62ee6929"
 
   url "https://cdn.neisterse.com/gitsnail/releases/GitSnail%20v2_#{version}_#{arch}.dmg"
   name "GitSnail"
